@@ -1,0 +1,22 @@
+{
+  "name": "monovoid-dark",
+  "displayName": "Monovoid Dark",
+  "description": "Monovoid Dark by Neel Prajapati",
+  "publisher": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.120.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Monovoid Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Monovoid Dark-color-theme.json"
+      }
+    ]
+  }
+}
